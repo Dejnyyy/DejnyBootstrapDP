@@ -155,6 +155,24 @@
         "url": "https://www.dumponozek.cz/"
       }
     </script>
+    <!-- Google Analytics: načte se až po souhlasu z cookie lišty -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      function nactiGA() {
+        if (window.gaNacteno) return;
+        window.gaNacteno = true;
+        const s = document.createElement("script");
+        s.async = true;
+        s.src = "https://www.googletagmanager.com/gtag/js?id=G-K68YH6444X";
+        document.head.appendChild(s);
+        gtag("js", new Date());
+        gtag("config", "G-K68YH6444X");
+      }
+      try {
+        if (localStorage.getItem("cookies") === "ano") nactiGA();
+      } catch (e) {}
+    </script>
   </head>
   <body class="font-sans text-slate-800 antialiased bg-white">
     <!-- Header -->
@@ -631,6 +649,35 @@
       </div>
     </footer>
 
+    <!-- Cookie lišta -->
+    <div
+      id="cookie-lista"
+      class="hidden fixed inset-x-0 bottom-0 z-50 border-t border-slate-200 bg-white"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row sm:items-center gap-3 sm:justify-between"
+      >
+        <p class="text-sm text-slate-600">
+          Se souhlasem měříme návštěvnost přes Google Analytics, abychom věděli,
+          jak web zlepšit. Bez souhlasu se nic neměří.
+        </p>
+        <div class="flex gap-2 shrink-0">
+          <button
+            id="cookie-ne"
+            class="px-4 py-2 rounded-lg border border-slate-300 text-sm font-semibold text-slate-700 hover:bg-slate-50"
+          >
+            Odmítnout
+          </button>
+          <button
+            id="cookie-ano"
+            class="px-4 py-2 rounded-lg bg-brand text-sm font-semibold text-white hover:opacity-90"
+          >
+            Souhlasím
+          </button>
+        </div>
+      </div>
+    </div>
+
     <!-- Scripts -->
     <script>
       // Mobile menu toggle
@@ -643,6 +690,22 @@
       });
       // Year in footer
       document.getElementById("year").textContent = new Date().getFullYear();
+      // Cookie lišta — volba se pamatuje v localStorage
+      const lista = document.getElementById("cookie-lista");
+      let volba = null;
+      try {
+        volba = localStorage.getItem("cookies");
+      } catch (e) {}
+      if (!volba) lista.classList.remove("hidden");
+      const zvol = (hodnota) => {
+        try {
+          localStorage.setItem("cookies", hodnota);
+        } catch (e) {}
+        lista.classList.add("hidden");
+        if (hodnota === "ano") nactiGA();
+      };
+      document.getElementById("cookie-ano").addEventListener("click", () => zvol("ano"));
+      document.getElementById("cookie-ne").addEventListener("click", () => zvol("ne"));
     </script>
   </body>
 </html>
