@@ -3,54 +3,30 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Dům Ponožek – Kladno</title>
+    <title>Dům Ponožek Kladno – nadměrné, zdravotní a teplé ponožky</title>
+    <meta
+      name="description"
+      content="Prodejna ponožek na pěší zóně v Kladně. Nadměrné velikosti až do 51, zdravotní (lékařské) ponožky, které neškrtí, a extra teplé ponožky na zimu."
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta name="seznam-wmt" content="YDblcIOXCJDz29Uqeo6UYGmQGwCfgnxt" />
+    <meta name="theme-color" content="#0069bf" />
+    <link rel="canonical" href="https://www.dumponozek.cz/" />
 
-    <!-- Fonts & Tailwind (Play CDN) -->
+    <!-- Fonts & styly (Tailwind zkompilovaný do /assets/styles.css) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: { brand: "#0069bf" },
-            fontFamily: { sans: ["Inter", "ui-sans-serif", "system-ui"] },
-            boxShadow: {
-              soft: "0 10px 30px -10px rgba(2, 6, 23, 0.2)",
-            },
-          },
-        },
-      };
-    </script>
-    <style>
-      html {
-        scroll-behavior: smooth;
-      }
-      .anchor-offset {
-        scroll-margin-top: 96px;
-      }
-    </style>
-
-    <!-- ===== SEO & Social ===== -->
-    <link rel="canonical" href="https://www.dumponozek.cz/" />
-    <link rel="alternate" href="https://www.dumponozek.cz/" hreflang="cs-CZ" />
+    <link rel="stylesheet" href="/assets/styles.css" />
     <link
-      rel="alternate"
-      href="https://www.dumponozek.cz/"
-      hreflang="x-default"
+      rel="preload"
+      as="image"
+      href="/img/vyloha-prodejny-dum-ponozek-kladno.webp"
+      fetchpriority="high"
     />
-
-    <meta
-      name="description"
-      content="Dům Ponožek – prodejna ponožek a punčochového zboží na Kladně. České značky, zdravotní ponožky, nadměrné velikosti až 51, dětské čepice a spodní prádlo. Otevřeno Po–Pá 9–17, So 9–11:30."
-    />
-    <meta name="robots" content="index,follow" />
-    <meta name="seznam-wmt" content="YDblcIOXCJDz29Uqeo6UYGmQGwCfgnxt" />
-    <meta name="theme-color" content="#0069bf" />
 
     <!-- Open Graph -->
     <meta property="og:locale" content="cs_CZ" />
@@ -58,104 +34,190 @@
     <meta property="og:site_name" content="Dům Ponožek" />
     <meta
       property="og:title"
-      content="Dům Ponožek – ponožky a punčochové zboží | Kladno"
+      content="Dům Ponožek Kladno – nadměrné, zdravotní a teplé ponožky"
     />
     <meta
       property="og:description"
-      content="Kamenná prodejna s českými značkami. Zdravotní ponožky, nadměrné velikosti, dětské zboží. Otevřeno Po–Pá 9–17, So 9–11:30."
+      content="Ponožky až do velikosti 51, zdravotní ponožky, které neškrtí, a teplé ponožky na zimu. Kamenná prodejna na pěší zóně v Kladně."
     />
     <meta property="og:url" content="https://www.dumponozek.cz/" />
-    <meta
-      property="og:image"
-      content="https://www.dumponozek.cz/og-image.jpg"
-    />
+    <meta property="og:image" content="https://www.dumponozek.cz/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="Interiér prodejny Dům Ponožek v Kladně"
+      content="Interiér prodejny Dům Ponožek v Kladně se stěnami plnými ponožek"
     />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="Dům Ponožek – ponožky a punčochové zboží | Kladno"
+      content="Dům Ponožek Kladno – nadměrné, zdravotní a teplé ponožky"
     />
     <meta
       name="twitter:description"
-      content="Kamenná prodejna s českými značkami. Zdravotní ponožky, nadměrné velikosti, dětské zboží."
+      content="Ponožky až do velikosti 51, zdravotní ponožky, které neškrtí, a teplé ponožky na zimu. Pěší zóna Kladno."
     />
-    <meta
-      name="twitter:image"
-      content="https://www.dumponozek.cz/og-image.jpg"
-    />
+    <meta name="twitter:image" content="https://www.dumponozek.cz/og-image.jpg" />
 
     <!-- Icons -->
     <link rel="icon" href="/favicon.ico" sizes="any" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-
-    <!-- Sitemap -->
     <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
 
-    <!-- Performance hints -->
-    <link rel="preload" as="image" href="/DP 4 V3.jpg" />
-    <link rel="preconnect" href="https://www.google.com" />
-    <link rel="preconnect" href="https://maps.google.com" />
-
-    <!-- LocalBusiness structured data -->
+    <!-- Strukturovaná data -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "ClothingStore",
-        "name": "Dům Ponožek",
-        "image": ["https://www.dumponozek.cz/og-image.jpg"],
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "T. G. Masaryka 1272",
-          "addressLocality": "Kladno",
-          "postalCode": "272 01",
-          "addressCountry": "CZ"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 50.1456407,
-          "longitude": 14.0965073
-        },
-        "url": "https://www.dumponozek.cz/",
-        "telephone": "+420607510720",
-        "openingHoursSpecification": [
+        "@graph": [
           {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-              "Monday",
-              "Tuesday",
-              "Wednesday",
-              "Thursday",
-              "Friday"
-            ],
-            "opens": "09:00",
-            "closes": "17:00"
+            "@type": "Organization",
+            "@id": "https://www.dumponozek.cz/#organizace",
+            "name": "Dům Ponožek",
+            "alternateName": "Dumponozek.cz",
+            "url": "https://www.dumponozek.cz/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.dumponozek.cz/img/logo-512.png",
+              "width": 512,
+              "height": 512
+            },
+            "image": "https://www.dumponozek.cz/og-image.jpg",
+            "description": "Specializovaná kamenná prodejna ponožek a punčochového zboží v Kladně, otevřená od roku 2016. Nadměrné velikosti až do 51, zdravotní a teplé ponožky převážně od českých výrobců.",
+            "foundingDate": "2016",
+            "email": "info@dumponozek.cz",
+            "telephone": "+420607510720",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "T. G. Masaryka 1272",
+              "addressLocality": "Kladno",
+              "postalCode": "272 01",
+              "addressRegion": "Středočeský kraj",
+              "addressCountry": "CZ"
+            },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "customer service",
+              "telephone": "+420607510720",
+              "email": "info@dumponozek.cz",
+              "availableLanguage": "cs",
+              "areaServed": "CZ"
+            }
           },
           {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": "Saturday",
-            "opens": "09:00",
-            "closes": "11:30"
+            "@type": "ClothingStore",
+            "@id": "https://www.dumponozek.cz/#prodejna",
+            "name": "Dům Ponožek",
+            "url": "https://www.dumponozek.cz/",
+            "parentOrganization": { "@id": "https://www.dumponozek.cz/#organizace" },
+            "description": "Prodejna ponožek na pěší zóně v Kladně: ponožky v nadměrných velikostech až do 51, zdravotní (lékařské) ponožky s volným lemem, teplé a termo ponožky, podkolenky, punčochové zboží, dětské čepice a spodní prádlo.",
+            "image": [
+              "https://www.dumponozek.cz/og-image.jpg",
+              "https://www.dumponozek.cz/img/vyloha-prodejny-dum-ponozek-kladno.webp"
+            ],
+            "logo": "https://www.dumponozek.cz/img/logo-512.png",
+            "telephone": "+420607510720",
+            "email": "info@dumponozek.cz",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "T. G. Masaryka 1272",
+              "addressLocality": "Kladno",
+              "postalCode": "272 01",
+              "addressRegion": "Středočeský kraj",
+              "addressCountry": "CZ"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 50.1456407,
+              "longitude": 14.0965073
+            },
+            "hasMap": "https://maps.google.com/?q=T.+G.+Masaryka+1272,+Kladno",
+            "areaServed": ["Kladno", "Středočeský kraj"],
+            "currenciesAccepted": "CZK",
+            "priceRange": "Kč",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "09:00",
+                "closes": "17:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "09:00",
+                "closes": "11:30"
+              }
+            ],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Sortiment prodejny Dům Ponožek",
+              "itemListElement": [
+                { "@type": "OfferCatalog", "name": "Ponožky v nadměrných velikostech až do 51", "url": "https://www.dumponozek.cz/nadmerne-velikosti" },
+                { "@type": "OfferCatalog", "name": "Zdravotní a lékařské ponožky", "url": "https://www.dumponozek.cz/zdravotni-ponozky" },
+                { "@type": "OfferCatalog", "name": "Teplé a termo ponožky", "url": "https://www.dumponozek.cz/teple-ponozky" },
+                { "@type": "OfferCatalog", "name": "Dětské ponožky, čepice a spodní prádlo" },
+                { "@type": "OfferCatalog", "name": "Dárkové ponožky" }
+              ]
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.dumponozek.cz/#web",
+            "url": "https://www.dumponozek.cz/",
+            "name": "Dům Ponožek",
+            "inLanguage": "cs-CZ",
+            "publisher": { "@id": "https://www.dumponozek.cz/#organizace" }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://www.dumponozek.cz/#stranka",
+            "url": "https://www.dumponozek.cz/",
+            "name": "Dům Ponožek Kladno – nadměrné, zdravotní a teplé ponožky",
+            "isPartOf": { "@id": "https://www.dumponozek.cz/#web" },
+            "about": { "@id": "https://www.dumponozek.cz/#prodejna" },
+            "primaryImageOfPage": "https://www.dumponozek.cz/og-image.jpg",
+            "inLanguage": "cs-CZ",
+            "datePublished": "2023-07-18",
+            "dateModified": "2026-12-08"
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://www.dumponozek.cz/#casto-kladene-dotazy",
+            "isPartOf": { "@id": "https://www.dumponozek.cz/#stranka" },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Jak velké ponožky v Domě Ponožek seženu?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Ponožky vedeme i v nadměrných velikostech až do velikosti 51, a to pánské společenské, sportovní, pracovní i zdravotní. Vyzkoušíte si je přímo v prodejně v Kladně." }
+              },
+              {
+                "@type": "Question",
+                "name": "Máte zdravotní (lékařské) ponožky, které neškrtí?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Ano. Zdravotní ponožky mají volný lem bez stahovací gumy, takže netlačí a neškrtí. Hodí se pro citlivé a oteklé nohy, pro diabetiky i pro lidi, kteří celý den stojí nebo sedí." }
+              },
+              {
+                "@type": "Question",
+                "name": "Prodáváte teplé ponožky na zimu?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Ano, v zimě máme velký výběr teplých a termo ponožek – silnější pleteniny, ponožky s vlnou a froté. Hodí se na hory, do práce venku i na doma." }
+              },
+              {
+                "@type": "Question",
+                "name": "Kdy má prodejna Dům Ponožek otevřeno?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Pondělí až pátek 9:00–17:00, v sobotu 9:00–11:30, v neděli je zavřeno. Prodejna je na adrese T. G. Masaryka 1272 na pěší zóně v Kladně." }
+              },
+              {
+                "@type": "Question",
+                "name": "Dá se u vás nakoupit přes e-shop?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Ne, e-shop jsme v prosinci 2022 ukončili. Prodáváme jen v kamenné prodejně v Kladně, kde si ponožky můžete prohlédnout a osahat. Na dostupnost konkrétního zboží se můžete zeptat telefonicky na +420 607 510 720." }
+              }
+            ]
           }
-        ],
-        "priceRange": "$"
+        ]
       }
     </script>
 
-    <!-- WebSite structured data -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "Dům Ponožek",
-        "url": "https://www.dumponozek.cz/"
-      }
-    </script>
     <!-- Google Analytics: načte se až po souhlasu z cookie lišty -->
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -180,10 +242,16 @@
     <header
       class="sticky top-0 z-50 border-b border-slate-200/70 bg-white/80 backdrop-blur"
     >
-      <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Hlavní menu">
         <div class="h-16 flex items-center justify-between">
-          <a href="#top" class="flex items-center gap-3 group">
-            <img class="h-16 w-auto" src="/logo.png" alt="Dům Ponožek logo" />
+          <a href="/" class="flex items-center gap-3 group">
+            <img
+              class="h-16 w-auto"
+              src="/img/logo.png"
+              width="225"
+              height="111"
+              alt="Dům Ponožek – logo"
+            />
             <span class="sr-only">Dům Ponožek</span>
           </a>
           <button
@@ -191,6 +259,7 @@
             class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-slate-300/70 bg-white/80 hover:bg-white shadow-sm"
             aria-label="Otevřít menu"
             aria-expanded="false"
+            aria-controls="mobile-menu"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -201,6 +270,7 @@
               stroke-width="2"
               stroke-linecap="round"
               stroke-linejoin="round"
+              aria-hidden="true"
             >
               <line x1="3" y1="6" x2="21" y2="6" />
               <line x1="3" y1="12" x2="21" y2="12" />
@@ -208,6 +278,13 @@
             </svg>
           </button>
           <ul class="hidden md:flex items-center gap-8 text-[15px]">
+            <li>
+              <a
+                href="#sortiment"
+                class="relative py-2 hover:text-brand after:absolute after:left-1/2 after:-bottom-0.5 after:h-0.5 after:w-0 after:-translate-x-1/2 after:bg-brand after:transition-all hover:after:w-full"
+                >Sortiment</a
+              >
+            </li>
             <li>
               <a
                 href="#about"
@@ -226,7 +303,7 @@
               <a
                 href="#address"
                 class="relative py-2 hover:text-brand after:absolute after:left-1/2 after:-bottom-0.5 after:h-0.5 after:w-0 after:-translate-x-1/2 after:bg-brand after:transition-all hover:after:w-full"
-                >Kontaktní údaje</a
+                >Kontakt</a
               >
             </li>
             <li>
@@ -243,406 +320,558 @@
           class="md:hidden hidden border-t border-slate-200/70"
         >
           <ul class="px-2 py-3 space-y-1 text-[15px]">
-            <li>
-              <a
-                class="block rounded-md px-3 py-2 hover:bg-slate-100"
-                href="#about"
-                >O nás</a
-              >
-            </li>
-            <li>
-              <a
-                class="block rounded-md px-3 py-2 hover:bg-slate-100"
-                href="#store"
-                >Otevírací doba</a
-              >
-            </li>
-            <li>
-              <a
-                class="block rounded-md px-3 py-2 hover:bg-slate-100"
-                href="#address"
-                >Kontaktní údaje</a
-              >
-            </li>
-            <li>
-              <a
-                class="block rounded-md px-3 py-2 hover:bg-slate-100"
-                href="#products"
-                >Galerie</a
-              >
-            </li>
+            <li><a class="block rounded-md px-3 py-2 hover:bg-slate-100" href="#sortiment">Sortiment</a></li>
+            <li><a class="block rounded-md px-3 py-2 hover:bg-slate-100" href="#about">O nás</a></li>
+            <li><a class="block rounded-md px-3 py-2 hover:bg-slate-100" href="#store">Otevírací doba</a></li>
+            <li><a class="block rounded-md px-3 py-2 hover:bg-slate-100" href="#address">Kontakt</a></li>
+            <li><a class="block rounded-md px-3 py-2 hover:bg-slate-100" href="#products">Galerie</a></li>
           </ul>
         </div>
       </nav>
     </header>
 
-    <!-- Hero -->
-    <section id="top" class="relative overflow-hidden">
-      <div
-        class="absolute inset-0 -z-10 bg-gradient-to-b from-brand/10 via-white to-white"
-      ></div>
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="py-16 lg:py-24 grid lg:grid-cols-2 gap-12 items-center">
-          <div>
-            <span
-              class="inline-flex items-center gap-2 rounded-full border border-brand/20 bg-brand/5 px-3 py-1 text-[12px] font-medium text-brand"
-            >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                class="h-4 w-4"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M20 7h-9a4 4 0 0 0-4 4v9" />
-                <path d="M9 7V5a2 2 0 0 1 2-2h9" />
-                <path d="M7 15H5a2 2 0 0 0-2 2v2" />
-              </svg>
-              Od roku 2016 na Kladně
-            </span>
-            <h1 class="mt-4 text-4xl sm:text-5xl font-extrabold text-slate-900">
-              Ponožky a punčochové zboží
-            </h1>
-            <p class="mt-4 text-slate-600 text-lg leading-relaxed max-w-xl">
-              Kamenná prodejna s širokým výběrem českých značek. Osobní přístup,
-              odborné poradenství a poctivé ceny.
-            </p>
-            <div class="mt-8 flex flex-wrap gap-3">
-              <a
-                href="tel:+420607510720"
-                class="inline-flex items-center gap-2 rounded-xl bg-brand px-5 py-3 text-white font-semibold shadow-soft hover:opacity-90"
+    <main>
+      <!-- Hero -->
+      <section id="top" class="relative overflow-hidden">
+        <div
+          class="absolute inset-0 -z-10 bg-gradient-to-b from-brand/10 via-white to-white"
+        ></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="py-16 lg:py-24 grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <span
+                class="inline-flex items-center gap-2 rounded-full border border-brand/20 bg-brand/5 px-3 py-1 text-[12px] font-medium text-brand"
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
-                  class="h-5 w-5"
+                  class="h-4 w-4"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
                   stroke-width="2"
                   stroke-linecap="round"
                   stroke-linejoin="round"
+                  aria-hidden="true"
                 >
-                  <path
-                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.72c.12.9.3 1.77.54 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.47-1.47a2 2 0 0 1 2.11-.45c.84.24 1.71.42 2.61.54A2 2 0 0 1 22 16.92z"
-                  />
+                  <path d="M20 7h-9a4 4 0 0 0-4 4v9" />
+                  <path d="M9 7V5a2 2 0 0 1 2-2h9" />
+                  <path d="M7 15H5a2 2 0 0 0-2 2v2" />
                 </svg>
-                Zavolat
-              </a>
-              <a
-                href="#products"
-                class="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 font-semibold text-slate-800 shadow-soft hover:bg-slate-50"
-                >Galerie</a
+                Od roku 2016 na pěší zóně v Kladně
+              </span>
+              <h1 class="mt-4 text-4xl sm:text-5xl font-extrabold text-slate-900">
+                Ponožky v nadměrných velikostech, zdravotní i extra teplé
+              </h1>
+              <p class="mt-4 text-slate-600 text-lg leading-relaxed max-w-xl">
+                Dům Ponožek je kamenná prodejna ponožek a punčochového zboží
+                v Kladně. Máme ponožky až do velikosti 51, zdravotní ponožky,
+                které neškrtí, a pořádně teplé ponožky na zimu – převážně od
+                českých výrobců. Vše si prohlédnete na místě a rádi poradíme.
+              </p>
+              <div class="mt-8 flex flex-wrap gap-3">
+                <a
+                  href="tel:+420607510720"
+                  class="inline-flex items-center gap-2 rounded-xl bg-brand px-5 py-3 text-white font-semibold shadow-soft hover:opacity-90"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.72c.12.9.3 1.77.54 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.47-1.47a2 2 0 0 1 2.11-.45c.84.24 1.71.42 2.61.54A2 2 0 0 1 22 16.92z"
+                    />
+                  </svg>
+                  Zavolat
+                </a>
+                <a
+                  href="#sortiment"
+                  class="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 font-semibold text-slate-800 shadow-soft hover:bg-slate-50"
+                  >Sortiment</a
+                >
+                <a
+                  href="https://maps.google.com/?q=T.+G.+Masaryka+1272,+Kladno"
+                  class="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 font-semibold text-slate-800 shadow-soft hover:bg-slate-50"
+                  target="_blank"
+                  rel="noopener"
+                  >Navigovat</a
+                >
+              </div>
+              <dl
+                class="mt-10 grid grid-cols-2 sm:grid-cols-3 gap-6 max-w-xl text-sm"
               >
-              <a
-                href="https://maps.google.com/?q=T.+G.+Masaryka+1272,+Kladno"
-                class="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 font-semibold text-slate-800 shadow-soft hover:bg-slate-50"
-                target="_blank"
-                rel="noopener"
-                >Navigovat</a
-              >
+                <div class="rounded-2xl border border-slate-200 p-4 bg-white/60">
+                  <dt class="font-semibold text-slate-900">
+                    <a href="/nadmerne-velikosti" class="hover:text-brand">Nadměrné velikosti</a>
+                  </dt>
+                  <dd class="mt-1 text-slate-600">Až do velikosti 51</dd>
+                </div>
+                <div class="rounded-2xl border border-slate-200 p-4 bg-white/60">
+                  <dt class="font-semibold text-slate-900">
+                    <a href="/zdravotni-ponozky" class="hover:text-brand">Zdravotní ponožky</a>
+                  </dt>
+                  <dd class="mt-1 text-slate-600">Volný lem, neškrtí</dd>
+                </div>
+                <div class="rounded-2xl border border-slate-200 p-4 bg-white/60">
+                  <dt class="font-semibold text-slate-900">
+                    <a href="/teple-ponozky" class="hover:text-brand">Teplé ponožky</a>
+                  </dt>
+                  <dd class="mt-1 text-slate-600">Termo, vlna i froté</dd>
+                </div>
+              </dl>
             </div>
-            <dl
-              class="mt-10 grid grid-cols-2 sm:grid-cols-3 gap-6 max-w-xl text-sm"
-            >
-              <div class="rounded-2xl border border-slate-200 p-4 bg-white/60">
-                <dt class="font-semibold text-slate-900">České značky</dt>
-                <dd class="mt-1 text-slate-600">Prověřená kvalita</dd>
+            <div class="relative">
+              <div class="relative mx-auto w-full max-w-xl">
+                <img
+                  src="/img/vyloha-prodejny-dum-ponozek-kladno.webp"
+                  width="753"
+                  height="600"
+                  fetchpriority="high"
+                  alt="Výloha prodejny Dům Ponožek s nápisem Ponožky – punčochové zboží na pěší zóně v Kladně"
+                  class="w-full rounded-3xl shadow-2xl shadow-brand/10 ring-1 ring-slate-200"
+                />
+                <img
+                  src="/img/barevne-ponozky-a-podkolenky.webp"
+                  width="675"
+                  height="900"
+                  alt="Stěna barevných ponožek a podkolenek v prodejně"
+                  class="hidden sm:block absolute -bottom-10 -left-10 w-40 rounded-2xl shadow-soft ring-1 ring-slate-200"
+                />
+                <img
+                  src="/img/interier-prodejny-ponozek-kladno.webp"
+                  width="800"
+                  height="600"
+                  alt="Interiér prodejny ponožek v Kladně"
+                  class="hidden sm:block absolute -top-10 -right-10 w-48 rounded-2xl shadow-soft ring-1 ring-slate-200"
+                />
               </div>
-              <div class="rounded-2xl border border-slate-200 p-4 bg-white/60">
-                <dt class="font-semibold text-slate-900">Osobní přístup</dt>
-                <dd class="mt-1 text-slate-600">Rádi poradíme</dd>
-              </div>
-              <div class="rounded-2xl border border-slate-200 p-4 bg-white/60">
-                <dt class="font-semibold text-slate-900">Nadměrné velikosti</dt>
-                <dd class="mt-1 text-slate-600">Až do 51</dd>
-              </div>
-            </dl>
-          </div>
-          <div class="relative">
-            <div class="relative mx-auto w-full max-w-xl">
-              <img
-                src="DP 4 V3.jpg"
-                alt="Interiér prodejny Dům Ponožek"
-                class="w-full rounded-3xl shadow-2xl shadow-brand/10 ring-1 ring-slate-200"
-              />
-              <img
-                src="4_DP 2.jpg"
-                alt="Zboží v prodejně"
-                class="hidden sm:block absolute -bottom-10 -left-10 w-40 rounded-2xl shadow-soft ring-1 ring-slate-200"
-              />
-              <img
-                src="4_DP 3.jpg"
-                alt="Výloha prodejny"
-                class="hidden sm:block absolute -top-10 -right-10 w-48 rounded-2xl shadow-soft ring-1 ring-slate-200"
-              />
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- About -->
-    <section id="about" class="anchor-offset py-20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid lg:grid-cols-2 gap-12 items-start">
-          <div>
-            <h2 class="text-3xl font-bold tracking-tight text-slate-900">
-              Proč nakupovat u nás?
-            </h2>
-            <ul class="mt-6 space-y-3 text-slate-700">
-              <li class="flex gap-3">
-                <span class="mt-1 text-brand">✓</span> Velký výběr ponožek a
-                punčochového zboží
-              </li>
-              <li class="flex gap-3">
-                <span class="mt-1 text-brand">✓</span> Prověřené zboží převážně
-                českých výrobců
-              </li>
-              <li class="flex gap-3">
-                <span class="mt-1 text-brand">✓</span> Naše práce je nám
-                koníčkem
-              </li>
-              <li class="flex gap-3">
-                <span class="mt-1 text-brand">✓</span> Přijatelné ceny a vysoká
-                odbornost obsluhy
-              </li>
-              <li class="flex gap-3">
-                <span class="mt-1 text-brand">✓</span> Poradíme a navrhneme
-                nejlepší řešení pro každou nožku
-              </li>
-            </ul>
-            <h3 class="mt-10 text-xl font-semibold text-slate-900">Nabízíme</h3>
-            <p class="mt-3 text-slate-700">
-              <strong>Ohromné množství ponožek</strong> – sportovní i
-              společenské, podkolenky všech druhů a velikostí pro ženy, muže i
-              děti.
-            </p>
-            <ul class="mt-4 grid sm:grid-cols-2 gap-2 text-slate-700">
-              <li>• Zdravotní ponožky</li>
-              <li>• Nadměrné velikosti (až do 51)</li>
-              <li>• Dětské kloboučky a čepice</li>
-              <li>• Dětské spodní prádlo</li>
-              <li>• Český porcelán s motivy krtečka</li>
-              <li>• Tradiční skleněné vánoční ozdoby a dekorace</li>
-            </ul>
+      <!-- Sortiment / specializace -->
+      <section id="sortiment" class="anchor-offset py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 class="text-3xl font-bold tracking-tight text-slate-900">
+            Na co se specializujeme
+          </h2>
+          <p class="mt-3 max-w-2xl text-slate-600">
+            Ponožky, které jinde nemají nebo je nemají ve vaší velikosti. Ke
+            každé nožce vám najdeme tu správnou.
+          </p>
+          <div class="mt-8 grid md:grid-cols-3 gap-6">
+            <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
+              <h3 class="text-xl font-semibold text-slate-900">
+                Ponožky nadměrných velikostí
+              </h3>
+              <p class="mt-3 text-slate-700">
+                Pánské ponožky až do velikosti 51 – společenské, sportovní,
+                pracovní i zdravotní. Žádné natahování menšího čísla, které
+                tlačí a rychle se prodře.
+              </p>
+              <a
+                href="/nadmerne-velikosti"
+                class="mt-4 inline-flex text-sm font-semibold text-brand hover:underline"
+                >Ponožky až do velikosti 51</a
+              >
+            </article>
+            <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
+              <h3 class="text-xl font-semibold text-slate-900">
+                Zdravotní a lékařské ponožky
+              </h3>
+              <p class="mt-3 text-slate-700">
+                Ponožky s volným lemem bez stahovací gumy, které neškrtí ani
+                nezanechávají otlaky. Pro oteklé a citlivé nohy, diabetiky
+                i seniory.
+              </p>
+              <a
+                href="/zdravotni-ponozky"
+                class="mt-4 inline-flex text-sm font-semibold text-brand hover:underline"
+                >Zdravotní ponožky bez gumy</a
+              >
+            </article>
+            <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
+              <h3 class="text-xl font-semibold text-slate-900">
+                Extra teplé ponožky
+              </h3>
+              <p class="mt-3 text-slate-700">
+                Termo ponožky, ponožky s vlnou a silné froté na zimu, na hory
+                i do práce venku. Pro ty, kterým je pořád zima na nohy.
+              </p>
+              <a
+                href="/teple-ponozky"
+                class="mt-4 inline-flex text-sm font-semibold text-brand hover:underline"
+                >Teplé a termo ponožky</a
+              >
+            </article>
           </div>
-          <div>
-            <figure class="relative">
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="anchor-offset py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid lg:grid-cols-2 gap-12 items-start">
+            <div>
+              <h2 class="text-3xl font-bold tracking-tight text-slate-900">
+                Proč nakupovat u nás?
+              </h2>
+              <ul class="mt-6 space-y-3 text-slate-700">
+                <li class="flex gap-3">
+                  <span class="mt-1 text-brand" aria-hidden="true">✓</span>
+                  Velký výběr ponožek a punčochového zboží pro ženy, muže i děti
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-1 text-brand" aria-hidden="true">✓</span>
+                  Ponožky v nadměrných velikostech až do 51
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-1 text-brand" aria-hidden="true">✓</span>
+                  Prověřené zboží převážně od českých výrobců
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-1 text-brand" aria-hidden="true">✓</span>
+                  Přijatelné ceny a obsluha, která ponožkám opravdu rozumí
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-1 text-brand" aria-hidden="true">✓</span>
+                  Poradíme a navrhneme nejlepší řešení pro každou nožku
+                </li>
+              </ul>
+              <h3 class="mt-10 text-xl font-semibold text-slate-900">Nabízíme</h3>
+              <p class="mt-3 text-slate-700">
+                <strong>Ohromné množství ponožek</strong> – sportovní
+                i společenské, podkolenky všech druhů a velikostí pro ženy, muže
+                i děti. Navíc:
+              </p>
+              <ul class="mt-4 grid sm:grid-cols-2 gap-2 text-slate-700">
+                <li>• <a href="/nadmerne-velikosti" class="hover:text-brand hover:underline">Nadměrné velikosti (až do 51)</a></li>
+                <li>• <a href="/zdravotni-ponozky" class="hover:text-brand hover:underline">Zdravotní a lékařské ponožky</a></li>
+                <li>• <a href="/teple-ponozky" class="hover:text-brand hover:underline">Teplé a termo ponožky</a></li>
+                <li>• Dárkové ponožky v krabičkách</li>
+                <li>• Dětské kloboučky a čepice</li>
+                <li>• Dětské spodní prádlo</li>
+                <li>• Český porcelán s motivy krtečka</li>
+                <li>• Tradiční skleněné vánoční ozdoby</li>
+              </ul>
+              <h3 class="mt-10 text-xl font-semibold text-slate-900">Náš příběh</h3>
+              <p class="mt-3 text-slate-700">
+                Ponožkám se věnujeme od podzimu 2016, kdy jsme otevřeli prodejnu
+                na pěší zóně v Kladně. V létě 2020 jsme se přestěhovali do
+                větších prostor kousek od té první. Krátce jsme zkoušeli
+                i e-shop, ale v prosinci 2022 jsme se vrátili k tomu, co nás
+                baví nejvíc: osobnímu prodeji. U nás si zboží prohlédnete,
+                osaháte a odejdete s ponožkami, které opravdu sedí.
+              </p>
+            </div>
+            <div>
+              <figure class="relative">
+                <img
+                  src="/img/stena-ponozek-ceske-znacky.webp"
+                  width="675"
+                  height="900"
+                  loading="lazy"
+                  alt="Stěna s ponožkami českých značek v prodejně Dům Ponožek"
+                  class="w-full rounded-3xl shadow-2xl ring-1 ring-slate-200"
+                />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hours / Store -->
+      <section id="store" class="anchor-offset py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
               <img
-                src="4_DP 1.jpg"
-                alt="Ukázka sortimentu"
-                class="w-full rounded-3xl shadow-2xl ring-1 ring-slate-200"
+                src="/img/vyloha-prodejny-dum-ponozek-kladno.webp"
+                width="753"
+                height="600"
+                loading="lazy"
+                alt="Vchod do prodejny Dům Ponožek, T. G. Masaryka 1272, Kladno"
+                class="w-full rounded-3xl shadow-soft ring-1 ring-slate-200"
+              />
+            </div>
+            <div>
+              <h2 class="text-3xl font-bold tracking-tight text-slate-900">
+                Otevírací doba
+              </h2>
+              <div
+                class="mt-6 w-full max-w-md rounded-2xl border border-slate-200 bg-white p-6 shadow-soft"
+              >
+                <dl class="divide-y divide-slate-200">
+                  <div class="flex items-center justify-between py-3">
+                    <dt class="text-slate-700">Pondělí – Pátek</dt>
+                    <dd class="font-semibold text-slate-900">9:00 – 17:00</dd>
+                  </div>
+                  <div class="flex items-center justify-between py-3">
+                    <dt class="text-slate-700">Sobota</dt>
+                    <dd class="font-semibold text-slate-900">9:00 – 11:30</dd>
+                  </div>
+                  <div class="flex items-center justify-between py-3">
+                    <dt class="text-slate-700">Neděle</dt>
+                    <dd class="text-slate-500">Zavřeno</dd>
+                  </div>
+                </dl>
+              </div>
+              <div class="mt-6 flex flex-wrap gap-3">
+                <a
+                  href="tel:+420607510720"
+                  class="inline-flex items-center gap-2 rounded-xl bg-brand px-5 py-3 text-white font-semibold shadow-soft hover:opacity-90"
+                  >Zavolat</a
+                >
+                <a
+                  href="#address"
+                  class="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 font-semibold text-slate-800 shadow-soft hover:bg-slate-50"
+                  >Kontakt</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Address / Contact -->
+      <section id="address" class="anchor-offset py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid lg:grid-cols-2 gap-12 items-start">
+            <div>
+              <h2 class="text-3xl font-bold tracking-tight text-slate-900">
+                Kontaktní údaje
+              </h2>
+              <address class="mt-6 space-y-4 text-slate-700 not-italic">
+                <p>
+                  <span class="block font-semibold text-slate-900"
+                    >Adresa prodejny</span
+                  >
+                  <span class="block">T. G. Masaryka 1272 (pěší zóna)</span>
+                  <span class="block">272 01 Kladno</span>
+                </p>
+                <p>
+                  tel:
+                  <a
+                    class="font-semibold text-brand hover:underline"
+                    href="tel:+420607510720"
+                    >+420 607 510 720</a
+                  >
+                </p>
+                <p>
+                  e‑mail:
+                  <!--email_off--><a
+                    class="font-semibold text-brand hover:underline"
+                    href="mailto:info@dumponozek.cz"
+                    >info@dumponozek.cz</a
+                  ><!--/email_off-->
+                </p>
+              </address>
+            </div>
+            <div>
+              <h3 class="sr-only">Mapa</h3>
+              <div
+                class="relative w-full h-72 sm:h-96 rounded-3xl overflow-hidden shadow-2xl ring-1 ring-slate-200"
+              >
+                <iframe
+                  title="Mapa – Dům Ponožek, T. G. Masaryka 1272, Kladno"
+                  class="absolute inset-0 w-full h-full"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2556.8284663517657!2d14.096507311929791!3d50.14564070914537!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470bb7dbb82f9439%3A0x2381d102cab1288d!2sT.%20G.%20Masaryka%2C%20272%2001%20Kladno%2C%20Czechia!5e0!3m2!1scs!2scz!4v1686859775290!5m2!1scs!2scz"
+                  style="border: 0"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+
+          <p class="mt-10 text-slate-600">
+            Sháníte konkrétní velikost nebo druh ponožek? Zavolejte nám předem,
+            rádi ověříme, co máme skladem.
+          </p>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section id="products" class="anchor-offset py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex items-end justify-between gap-4">
+            <h2 class="text-3xl font-bold tracking-tight text-slate-900">
+              Fotogalerie
+            </h2>
+            <a
+              href="#top"
+              class="hidden sm:inline-flex text-sm font-semibold text-brand hover:underline"
+              >Zpět nahoru</a
+            >
+          </div>
+          <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <figure
+              class="group relative overflow-hidden rounded-2xl shadow-soft ring-1 ring-slate-200"
+            >
+              <img
+                src="/img/stena-ponozek-ceske-znacky.webp"
+                width="675"
+                height="900"
+                loading="lazy"
+                alt="Pánské a dámské ponožky českých značek na stěně prodejny"
+                class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+            </figure>
+            <figure
+              class="group relative overflow-hidden rounded-2xl shadow-soft ring-1 ring-slate-200"
+            >
+              <img
+                src="/img/barevne-ponozky-a-podkolenky.webp"
+                width="675"
+                height="900"
+                loading="lazy"
+                alt="Barevné ponožky a podkolenky v Domě Ponožek"
+                class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+            </figure>
+            <figure
+              class="group relative overflow-hidden rounded-2xl shadow-soft ring-1 ring-slate-200"
+            >
+              <img
+                src="/img/interier-prodejny-ponozek-kladno.webp"
+                width="800"
+                height="600"
+                loading="lazy"
+                alt="Interiér prodejny ponožek na pěší zóně v Kladně"
+                class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+            </figure>
+            <figure
+              class="group relative overflow-hidden rounded-2xl shadow-soft ring-1 ring-slate-200"
+            >
+              <img
+                src="/img/darkove-ponozky-donut.webp"
+                width="654"
+                height="800"
+                loading="lazy"
+                alt="Dárkové ponožky v krabičce ve tvaru donutu"
+                class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+            </figure>
+            <figure
+              class="group relative overflow-hidden rounded-2xl shadow-soft ring-1 ring-slate-200"
+            >
+              <img
+                src="/img/darkove-ponozky-pizza.webp"
+                width="800"
+                height="597"
+                loading="lazy"
+                alt="Dárkové ponožky v krabičce ve tvaru pizzy"
+                class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+            </figure>
+            <figure
+              class="group relative overflow-hidden rounded-2xl shadow-soft ring-1 ring-slate-200"
+            >
+              <img
+                src="/img/darkove-ponozky-hamburger.webp"
+                width="800"
+                height="533"
+                loading="lazy"
+                alt="Dárkové ponožky v krabičce ve tvaru hamburgeru"
+                class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
               />
             </figure>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Hours / Store -->
-    <section id="store" class="anchor-offset py-20 bg-slate-50">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid lg:grid-cols-2 gap-12 items-center">
-          <div>
-            <img
-              src="DP 4 V3.jpg"
-              alt="Interiér prodejny"
-              class="w-full rounded-3xl shadow-soft ring-1 ring-slate-200"
-            />
-          </div>
-          <div>
-            <h2 class="text-3xl font-bold tracking-tight text-slate-900">
-              Otevírací doba
-            </h2>
-            <div
-              class="mt-6 w-full max-w-md rounded-2xl border border-slate-200 bg-white p-6 shadow-soft"
-            >
-              <dl class="divide-y divide-slate-200">
-                <div class="flex items-center justify-between py-3">
-                  <dt class="text-slate-700">Pondělí – Pátek</dt>
-                  <dd class="font-semibold text-slate-900">9:00 – 17:00</dd>
-                </div>
-                <div class="flex items-center justify-between py-3">
-                  <dt class="text-slate-700">Sobota</dt>
-                  <dd class="font-semibold text-slate-900">9:00 – 11:30</dd>
-                </div>
-                <div class="flex items-center justify-between py-3">
-                  <dt class="text-slate-700">Neděle</dt>
-                  <dd class="text-slate-500">Zavřeno</dd>
-                </div>
-              </dl>
-            </div>
-            <div class="mt-6 flex flex-wrap gap-3">
-              <a
-                href="tel:+420607510720"
-                class="inline-flex items-center gap-2 rounded-xl bg-brand px-5 py-3 text-white font-semibold shadow-soft hover:opacity-90"
-                >Zavolat</a
-              >
-              <a
-                href="#address"
-                class="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 font-semibold text-slate-800 shadow-soft hover:bg-slate-50"
-                >Kontakt</a
-              >
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Address / Contact -->
-    <section id="address" class="anchor-offset py-20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid lg:grid-cols-2 gap-12 items-start">
-          <div>
-            <h2 class="text-3xl font-bold tracking-tight text-slate-900">
-              Kontaktní údaje
-            </h2>
-            <div class="mt-6 space-y-4 text-slate-700">
-              <p>
-                <span class="block font-semibold text-slate-900"
-                  >Adresa prodejny</span
-                >
-                <span class="block">T. G. Masaryka 1272 (pěší zóna)</span>
-                <span class="block">272 01 Kladno</span>
-              </p>
-              <p>
-                tel:
-                <a
-                  class="font-semibold text-brand hover:underline"
-                  href="tel:+420607510720"
-                  >+420 607 510 720</a
-                >
-              </p>
-              <p>
-                e‑mail:
-                <a
-                  class="font-semibold text-brand hover:underline"
-                  href="mailto:info@dumponozek.cz"
-                  >info@dumponozek.cz</a
-                >
-              </p>
-            </div>
-          </div>
-          <div>
-            <h3 class="sr-only">Mapa</h3>
-            <div
-              class="relative w-full h-72 sm:h-96 rounded-3xl overflow-hidden shadow-2xl ring-1 ring-slate-200"
-            >
-              <iframe
-                title="Mapa – Dům Ponožek"
-                class="absolute inset-0 w-full h-full"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2556.8284663517657!2d14.096507311929791!3d50.14564070914537!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470bb7dbb82f9439%3A0x2381d102cab1288d!2sT.%20G.%20Masaryka%2C%20272%2001%20Kladno%2C%20Czechia!5e0!3m2!1sen!2sus!4v1686859775290!5m2!1sen!2sus"
-                style="border: 0"
-                allowfullscreen=""
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-              ></iframe>
-            </div>
-          </div>
-        </div>
-
-        <p class="mt-10 text-slate-600">
-          Kontaktujte nás pro jakékoli dotazy. Rádi poradíme s výběrem.
-        </p>
-      </div>
-    </section>
-
-    <!-- Gallery -->
-    <section id="products" class="anchor-offset py-20 bg-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex items-end justify-between gap-4">
+      <!-- FAQ -->
+      <section id="dotazy" class="anchor-offset py-20 bg-slate-50">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 class="text-3xl font-bold tracking-tight text-slate-900">
-            Fotogalerie
+            Časté dotazy
           </h2>
-          <a
-            href="#top"
-            class="hidden sm:inline-flex text-sm font-semibold text-brand hover:underline"
-            >Zpět nahoru</a
-          >
+          <div class="mt-8 divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white shadow-soft">
+            <details class="group p-6">
+              <summary class="cursor-pointer font-semibold text-slate-900">
+                Jak velké ponožky v Domě Ponožek seženu?
+              </summary>
+              <p class="mt-3 text-slate-700">
+                Ponožky vedeme i v nadměrných velikostech až do velikosti 51,
+                a to pánské společenské, sportovní, pracovní i zdravotní.
+                Vyzkoušíte si je přímo v prodejně.
+                <a href="/nadmerne-velikosti" class="font-semibold text-brand hover:underline">Více o nadměrných velikostech</a>
+              </p>
+            </details>
+            <details class="group p-6">
+              <summary class="cursor-pointer font-semibold text-slate-900">
+                Máte zdravotní (lékařské) ponožky, které neškrtí?
+              </summary>
+              <p class="mt-3 text-slate-700">
+                Ano. Zdravotní ponožky mají volný lem bez stahovací gumy, takže
+                netlačí a neškrtí. Hodí se pro citlivé a oteklé nohy, pro
+                diabetiky i pro lidi, kteří celý den stojí nebo sedí.
+                <a href="/zdravotni-ponozky" class="font-semibold text-brand hover:underline">Více o zdravotních ponožkách</a>
+              </p>
+            </details>
+            <details class="group p-6">
+              <summary class="cursor-pointer font-semibold text-slate-900">
+                Prodáváte teplé ponožky na zimu?
+              </summary>
+              <p class="mt-3 text-slate-700">
+                Ano, v zimě máme velký výběr teplých a termo ponožek – silnější
+                pleteniny, ponožky s vlnou a froté. Hodí se na hory, do práce
+                venku i na doma.
+                <a href="/teple-ponozky" class="font-semibold text-brand hover:underline">Více o teplých ponožkách</a>
+              </p>
+            </details>
+            <details class="group p-6">
+              <summary class="cursor-pointer font-semibold text-slate-900">
+                Kdy má prodejna Dům Ponožek otevřeno?
+              </summary>
+              <p class="mt-3 text-slate-700">
+                Pondělí až pátek 9:00–17:00, v sobotu 9:00–11:30, v neděli je
+                zavřeno. Najdete nás na adrese T. G. Masaryka 1272 na pěší zóně
+                v Kladně.
+              </p>
+            </details>
+            <details class="group p-6">
+              <summary class="cursor-pointer font-semibold text-slate-900">
+                Dá se u vás nakoupit přes e-shop?
+              </summary>
+              <p class="mt-3 text-slate-700">
+                Ne, e-shop jsme v prosinci 2022 ukončili. Prodáváme jen
+                v kamenné prodejně v Kladně, kde si ponožky můžete prohlédnout
+                a osahat. Na dostupnost konkrétního zboží se zeptejte na
+                <a href="tel:+420607510720" class="font-semibold text-brand hover:underline">+420 607 510 720</a>.
+              </p>
+            </details>
+          </div>
         </div>
-        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <figure
-            class="group relative overflow-hidden rounded-2xl shadow-soft ring-1 ring-slate-200"
-          >
-            <img
-              src="4_DP 1.jpg"
-              alt="Prodejna – pohled 1"
-              class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
-            />
-          </figure>
-          <figure
-            class="group relative overflow-hidden rounded-2xl shadow-soft ring-1 ring-slate-200"
-          >
-            <img
-              src="4_DP 2.jpg"
-              alt="Prodejna – pohled 2"
-              class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
-            />
-          </figure>
-          <figure
-            class="group relative overflow-hidden rounded-2xl shadow-soft ring-1 ring-slate-200"
-          >
-            <img
-              src="4_DP 3.jpg"
-              alt="Prodejna – pohled 3"
-              class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
-            />
-          </figure>
-          <figure
-            class="group relative overflow-hidden rounded-2xl shadow-soft ring-1 ring-slate-200"
-          >
-            <img
-              src="donut.jpg"
-              alt="Interiér – detail"
-              class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
-            />
-          </figure>
-          <figure
-            class="group relative overflow-hidden rounded-2xl shadow-soft ring-1 ring-slate-200"
-          >
-            <img
-              src="pizza.jpg"
-              alt="Sortiment – ponožky"
-              class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
-            />
-          </figure>
-          <figure
-            class="group relative overflow-hidden rounded-2xl shadow-soft ring-1 ring-slate-200"
-          >
-            <img
-              src="hambacponozky.jpg"
-              alt="Výloha"
-              class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
-            />
-          </figure>
-        </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
     <!-- Footer -->
     <footer class="bg-slate-900">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <nav
+          class="pt-8 flex flex-wrap justify-center sm:justify-start gap-x-6 gap-y-2 text-sm text-slate-300"
+          aria-label="Sortiment"
+        >
+          <a class="hover:underline" href="/nadmerne-velikosti">Ponožky nadměrných velikostí</a>
+          <a class="hover:underline" href="/zdravotni-ponozky">Zdravotní ponožky</a>
+          <a class="hover:underline" href="/teple-ponozky">Teplé ponožky</a>
+        </nav>
         <div
           class="py-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-300"
         >
-          <p>&copy; <span id="year"></span> Dům Ponožek</p>
+          <p>&copy; <span id="year">2026</span> Dům Ponožek · T. G. Masaryka 1272, Kladno</p>
           <p>
-            <a
-              class="hover:underline"
-              href="https://www.dumponozek.cz/"
-              target="_blank"
-              rel="noopener"
-              >dumponozek.cz</a
-            >
-            <span class="mx-2 text-slate-500">|</span>
-            <a
-              class="hover:underline"
-              href="https://dejny.eu/"
-              target="_blank"
-              rel="noopener"
+            <a class="hover:underline" href="https://dejny.eu/" rel="noopener"
               >Designed by Dejny</a
             >
           </p>
@@ -679,34 +908,6 @@
       </div>
     </div>
 
-    <!-- Scripts -->
-    <script>
-      // Mobile menu toggle
-      const btn = document.getElementById("menu-btn");
-      const menu = document.getElementById("mobile-menu");
-      btn?.addEventListener("click", () => {
-        const open = menu.classList.contains("hidden");
-        menu.classList.toggle("hidden");
-        btn.setAttribute("aria-expanded", String(open));
-      });
-      // Year in footer
-      document.getElementById("year").textContent = new Date().getFullYear();
-      // Cookie lišta — volba se pamatuje v localStorage
-      const lista = document.getElementById("cookie-lista");
-      let volba = null;
-      try {
-        volba = localStorage.getItem("cookies");
-      } catch (e) {}
-      if (!volba) lista.classList.remove("hidden");
-      const zvol = (hodnota) => {
-        try {
-          localStorage.setItem("cookies", hodnota);
-        } catch (e) {}
-        lista.classList.add("hidden");
-        if (hodnota === "ano") nactiGA();
-      };
-      document.getElementById("cookie-ano").addEventListener("click", () => zvol("ano"));
-      document.getElementById("cookie-ne").addEventListener("click", () => zvol("ne"));
-    </script>
+    <script src="/assets/main.js" defer></script>
   </body>
 </html>

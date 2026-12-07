@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stránka nenalezena | Dům Ponožek Kladno</title>
+    <meta name="description" content="Tato stránka neexistuje. Pokračujte na úvod prodejny Dům Ponožek v Kladně." />
+    <meta name="robots" content="noindex,follow" />
+    <meta name="theme-color" content="#0069bf" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/styles.css" />
+
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+
+    <!-- Google Analytics: načte se až po souhlasu z cookie lišty -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      function nactiGA() {
+        if (window.gaNacteno) return;
+        window.gaNacteno = true;
+        const s = document.createElement("script");
+        s.async = true;
+        s.src = "https://www.googletagmanager.com/gtag/js?id=G-K68YH6444X";
+        document.head.appendChild(s);
+        gtag("js", new Date());
+        gtag("config", "G-K68YH6444X");
+      }
+      try {
+        if (localStorage.getItem("cookies") === "ano") nactiGA();
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="font-sans text-slate-800 antialiased bg-white">
+    <header
+      class="sticky top-0 z-50 border-b border-slate-200/70 bg-white/80 backdrop-blur"
+    >
+      <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Hlavní menu">
+        <div class="h-16 flex items-center justify-between">
+          <a href="/" class="flex items-center gap-3 group">
+            <img class="h-16 w-auto" src="/img/logo.png" width="225" height="111" alt="Dům Ponožek – logo" />
+            <span class="sr-only">Dům Ponožek</span>
+          </a>
+          <button
+            id="menu-btn"
+            class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-slate-300/70 bg-white/80 hover:bg-white shadow-sm"
+            aria-label="Otevřít menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+          <ul class="hidden md:flex items-center gap-8 text-[15px]">
+            <li><a href="/#sortiment" class="relative py-2 hover:text-brand after:absolute after:left-1/2 after:-bottom-0.5 after:h-0.5 after:w-0 after:-translate-x-1/2 after:bg-brand after:transition-all hover:after:w-full">Sortiment</a></li>
+            <li><a href="/#about" class="relative py-2 hover:text-brand after:absolute after:left-1/2 after:-bottom-0.5 after:h-0.5 after:w-0 after:-translate-x-1/2 after:bg-brand after:transition-all hover:after:w-full">O nás</a></li>
+            <li><a href="/#store" class="relative py-2 hover:text-brand after:absolute after:left-1/2 after:-bottom-0.5 after:h-0.5 after:w-0 after:-translate-x-1/2 after:bg-brand after:transition-all hover:after:w-full">Otevírací doba</a></li>
+            <li><a href="/#address" class="relative py-2 hover:text-brand after:absolute after:left-1/2 after:-bottom-0.5 after:h-0.5 after:w-0 after:-translate-x-1/2 after:bg-brand after:transition-all hover:after:w-full">Kontakt</a></li>
+            <li><a href="/#products" class="relative py-2 hover:text-brand after:absolute after:left-1/2 after:-bottom-0.5 after:h-0.5 after:w-0 after:-translate-x-1/2 after:bg-brand after:transition-all hover:after:w-full">Galerie</a></li>
+          </ul>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden border-t border-slate-200/70">
+          <ul class="px-2 py-3 space-y-1 text-[15px]">
+            <li><a class="block rounded-md px-3 py-2 hover:bg-slate-100" href="/#sortiment">Sortiment</a></li>
+            <li><a class="block rounded-md px-3 py-2 hover:bg-slate-100" href="/#about">O nás</a></li>
+            <li><a class="block rounded-md px-3 py-2 hover:bg-slate-100" href="/#store">Otevírací doba</a></li>
+            <li><a class="block rounded-md px-3 py-2 hover:bg-slate-100" href="/#address">Kontakt</a></li>
+            <li><a class="block rounded-md px-3 py-2 hover:bg-slate-100" href="/#products">Galerie</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="relative overflow-hidden">
+        <div class="absolute inset-0 -z-10 bg-gradient-to-b from-brand/10 via-white to-white"></div>
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-24 text-center">
+          <p class="text-sm font-semibold text-brand">Chyba 404</p>
+          <h1 class="mt-4 text-4xl sm:text-5xl font-extrabold text-slate-900">Tahle ponožka nemá pár</h1>
+          <p class="mt-4 text-slate-600 text-lg leading-relaxed">Stránka, kterou hledáte, neexistuje nebo byla přesunuta.</p>
+          <div class="mt-8 flex flex-wrap justify-center gap-3">
+            <a href="/" class="inline-flex items-center gap-2 rounded-xl bg-brand px-5 py-3 text-white font-semibold shadow-soft hover:opacity-90">Na úvodní stránku</a>
+            <a href="/nadmerne-velikosti" class="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 font-semibold text-slate-800 shadow-soft hover:bg-slate-50">Nadměrné velikosti</a>
+            <a href="/zdravotni-ponozky" class="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 font-semibold text-slate-800 shadow-soft hover:bg-slate-50">Zdravotní ponožky</a>
+            <a href="/teple-ponozky" class="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 font-semibold text-slate-800 shadow-soft hover:bg-slate-50">Teplé ponožky</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-slate-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <nav class="pt-8 flex flex-wrap justify-center sm:justify-start gap-x-6 gap-y-2 text-sm text-slate-300" aria-label="Sortiment">
+          <a class="hover:underline" href="/nadmerne-velikosti">Ponožky nadměrných velikostí</a>
+          <a class="hover:underline" href="/zdravotni-ponozky">Zdravotní ponožky</a>
+          <a class="hover:underline" href="/teple-ponozky">Teplé ponožky</a>
+        </nav>
+        <div class="py-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-300">
+          <p>&copy; <span id="year">2026</span> Dům Ponožek · T. G. Masaryka 1272, Kladno</p>
+          <p><a class="hover:underline" href="https://dejny.eu/" rel="noopener">Designed by Dejny</a></p>
+        </div>
+      </div>
+    </footer>
+
+    <div id="cookie-lista" class="hidden fixed inset-x-0 bottom-0 z-50 border-t border-slate-200 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row sm:items-center gap-3 sm:justify-between">
+        <p class="text-sm text-slate-600">
+          Se souhlasem měříme návštěvnost přes Google Analytics, abychom věděli,
+          jak web zlepšit. Bez souhlasu se nic neměří.
+        </p>
+        <div class="flex gap-2 shrink-0">
+          <button id="cookie-ne" class="px-4 py-2 rounded-lg border border-slate-300 text-sm font-semibold text-slate-700 hover:bg-slate-50">Odmítnout</button>
+          <button id="cookie-ano" class="px-4 py-2 rounded-lg bg-brand text-sm font-semibold text-white hover:opacity-90">Souhlasím</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="/assets/main.js" defer></script>
+  </body>
+</html>
